@@ -1,14 +1,14 @@
-<h1 align="center">Isfandiyor Ikromjanov</h1>
+<h1 align="center">G.R.I.Z.Z.L.I</h1>
 
 <p align="center">
-  <b>Cybersecurity Engineering student · Tashkent, Uzbekistan</b><br>
-  Aspiring penetration tester — web application and network security
+  <b>Isfandiyor Ikromjanov · Tashkent, Uzbekistan</b><br>
+  Cybersecurity Engineering student — aspiring penetration tester
 </p>
 
 <p align="center">
-  <a href="https://tuit.uz"><img src="https://img.shields.io/badge/TUIT-4th%20year-1F6FEB?style=flat-square" alt="TUIT"></a>
-  <img src="https://img.shields.io/badge/Haad%20Training%20Center-student-6E7681?style=flat-square" alt="Haad Training Center">
-  <img src="https://komarev.com/ghpvc/?username=Isfandiyor88&style=flat-square&color=1F6FEB&label=profile%20views" alt="Profile views">
+  <a href="https://tuit.uz"><img src="https://img.shields.io/badge/TUIT-4th%20year-2EA043?style=flat-square" alt="TUIT"></a>
+  <img src="https://img.shields.io/badge/Haad%20Training%20Center-student-238636?style=flat-square" alt="Haad Training Center">
+  <img src="https://komarev.com/ghpvc/?username=Isfandiyor88&style=flat-square&color=2EA043&label=profile%20views" alt="Profile views">
 </p>
 
 ---
@@ -17,8 +17,9 @@
 
 ```console
 $ whoami
-isfandiyor — 4th-year Cybersecurity Engineering student at TUIT,
-             also studying at Haad Training Center
+grizzli — Isfandiyor Ikromjanov
+          4th-year Cybersecurity Engineering student at TUIT,
+          also studying at Haad Training Center
 
 $ cat ~/.goal
 learn to break web apps and networks — legally, and explain how
