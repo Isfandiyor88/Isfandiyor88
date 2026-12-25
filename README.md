@@ -1,44 +1,62 @@
-# Isfandiyor Ikromjanov
+<h1 align="center">Isfandiyor Ikromjanov</h1>
 
-Cybersecurity Engineering student in Tashkent, Uzbekistan.
-Learning offensive security the slow way — one lab, one write-up at a time.
+<p align="center">
+  <b>Cybersecurity Engineering student · Tashkent, Uzbekistan</b><br>
+  Aspiring penetration tester — web application and network security
+</p>
 
-```console
-$ whoami
-isfandiyor — 4th-year Cybersecurity Engineering student
-             Tashkent University of Information Technologies (TUIT)
-             also studying at Haad Training Center
-
-$ cat ~/.focus
-web application security
-network penetration testing
-
-$ cat ~/.now
-PortSwigger Web Security Academy
-TryHackMe / Hack The Box
-recon scripting in Python and Bash
-```
-
-## Toolbox
-
-| Area | Tools |
-| --- | --- |
-| Languages | Python · Bash · PowerShell |
-| Web application security | Burp Suite |
-| Recon & traffic analysis | Nmap · Wireshark |
-| Exploitation | Metasploit |
-| Systems | Kali Linux · Linux · Windows |
-| Networking | TCP/IP |
-
-## Write-ups
-
-Lab and CTF write-ups land here as I finish them — each one with the path I took,
-what failed on the way, and why the fix actually works.
-
-## Scripts
-
-Small recon and automation tools I build while learning, mostly Python and Bash.
+<p align="center">
+  <a href="https://tuit.uz"><img src="https://img.shields.io/badge/TUIT-4th%20year-1F6FEB?style=flat-square" alt="TUIT"></a>
+  <img src="https://img.shields.io/badge/Haad%20Training%20Center-student-6E7681?style=flat-square" alt="Haad Training Center">
+  <img src="https://komarev.com/ghpvc/?username=Isfandiyor88&style=flat-square&color=1F6FEB&label=profile%20views" alt="Profile views">
+</p>
 
 ---
 
-**Goal for this year:** move from guided labs to independent boxes, and publish a write-up for every one of them.
+### whoami
+
+```console
+$ whoami
+isfandiyor — 4th-year Cybersecurity Engineering student at TUIT,
+             also studying at Haad Training Center
+
+$ cat ~/.goal
+learn to break web apps and networks — legally, and explain how
+```
+
+---
+
+### Stack
+
+**Languages**  
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white)
+
+**Tooling**  
+![Burp Suite](https://img.shields.io/badge/Burp%20Suite-FF6633?style=flat-square&logo=burpsuite&logoColor=white)
+![Metasploit](https://img.shields.io/badge/Metasploit-2596CD?style=flat-square&logo=metasploit&logoColor=white)
+![Nmap](https://img.shields.io/badge/Nmap-4682B4?style=flat-square&logoColor=white)
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white)
+
+**Systems**  
+![Kali Linux](https://img.shields.io/badge/Kali%20Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Windows](https://img.shields.io/badge/Windows-0078D4?style=flat-square&logo=windows&logoColor=white)
+
+**Focus areas**  
+`OWASP Top 10` &nbsp; `Web Application Security` &nbsp; `Network Penetration Testing` &nbsp; `TCP/IP` &nbsp; `Recon Automation`
+
+---
+
+### Currently learning
+
+- **PortSwigger Web Security Academy** — web application security
+- **TryHackMe / Hack The Box** — hands-on pentesting labs
+- **Python and Bash** — automating recon
+
+---
+
+### What you'll find here
+
+Write-ups from labs and CTF challenges, and small security scripts I build while learning.
