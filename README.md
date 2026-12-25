@@ -1,14 +1,13 @@
-<h1 align="center">G.R.I.Z.Z.L.I</h1>
-
+<!-- Header -->
 <p align="center">
-  <b>Isfandiyor Ikromjanov · Tashkent, Uzbekistan</b><br>
-  Cybersecurity Engineering student — aspiring penetration tester
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=30&pause=1000&color=00FF41&center=true&vCenter=true&width=800&height=55&lines=Isfandiyor+Ikromjanov;G.R.I.Z.Z.L.I;Cybersecurity+Engineering+Student;Aspiring+Penetration+Tester" alt="Isfandiyor Ikromjanov">
 </p>
 
 <p align="center">
-  <a href="https://tuit.uz"><img src="https://img.shields.io/badge/TUIT-4th%20year-2EA043?style=flat-square" alt="TUIT"></a>
-  <img src="https://img.shields.io/badge/Haad%20Training%20Center-student-238636?style=flat-square" alt="Haad Training Center">
-  <img src="https://komarev.com/ghpvc/?username=Isfandiyor88&style=flat-square&color=2EA043&label=profile%20views" alt="Profile views">
+  <a href="https://tuit.uz"><img src="https://img.shields.io/badge/TUIT-4th%20year-00FF41?style=for-the-badge&labelColor=0D1117" alt="TUIT"></a>
+  <img src="https://img.shields.io/badge/Haad%20Training%20Center-student-00FF41?style=for-the-badge&labelColor=0D1117" alt="Haad Training Center">
+  <img src="https://img.shields.io/badge/Tashkent-Uzbekistan-00FF41?style=for-the-badge&labelColor=0D1117" alt="Tashkent, Uzbekistan">
+  <img src="https://komarev.com/ghpvc/?username=Isfandiyor88&style=for-the-badge&color=00FF41&label=PROFILE+VIEWS" alt="Profile views">
 </p>
 
 ---
@@ -26,20 +25,19 @@ Cybersecurity Engineering student focused on **web application security** and **
 ### Stack
 
 **Languages**  
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
-![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white)
+![Python](https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=00FF41)
+![Bash](https://img.shields.io/badge/Bash-0D1117?style=for-the-badge&logo=gnubash&logoColor=00FF41)
+![PowerShell](https://img.shields.io/badge/PowerShell-0D1117?style=for-the-badge&logo=powershell&logoColor=00FF41)
 
 **Tooling**  
-![Burp Suite](https://img.shields.io/badge/Burp%20Suite-FF6633?style=flat-square&logo=burpsuite&logoColor=white)
-![Metasploit](https://img.shields.io/badge/Metasploit-2596CD?style=flat-square&logo=metasploit&logoColor=white)
-![Nmap](https://img.shields.io/badge/Nmap-4682B4?style=flat-square&logoColor=white)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white)
+![Kali Linux](https://img.shields.io/badge/Kali%20Linux-0D1117?style=for-the-badge&logo=kalilinux&logoColor=00FF41)
+![Burp Suite](https://img.shields.io/badge/Burp%20Suite-0D1117?style=for-the-badge&logo=burpsuite&logoColor=00FF41)
+![Metasploit](https://img.shields.io/badge/Metasploit-0D1117?style=for-the-badge&logo=metasploit&logoColor=00FF41)
+![Nmap](https://img.shields.io/badge/Nmap-0D1117?style=for-the-badge&logoColor=00FF41)
+![Wireshark](https://img.shields.io/badge/Wireshark-0D1117?style=for-the-badge&logo=wireshark&logoColor=00FF41)
 
 **Systems**  
-![Kali Linux](https://img.shields.io/badge/Kali%20Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Windows](https://img.shields.io/badge/Windows-0078D4?style=flat-square&logo=windows&logoColor=white)
+![Windows](https://img.shields.io/badge/Windows-0D1117?style=for-the-badge&logo=windows&logoColor=00FF41)
 
 **Focus areas**  
 `OWASP Top 10` &nbsp; `Web Application Security` &nbsp; `Network Penetration Testing` &nbsp; `TCP/IP` &nbsp; `Recon Automation`
@@ -57,3 +55,7 @@ Cybersecurity Engineering student focused on **web application security** and **
 ### What you'll find here
 
 Write-ups from labs and CTF challenges, and small security scripts I build while learning.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Isfandiyor88/Isfandiyor88/main/assets/claw.svg" alt="" width="100%">
+</p>
