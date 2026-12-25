@@ -58,5 +58,5 @@ Cybersecurity Engineering student focused on **web application security** and **
 Write-ups from labs and CTF challenges, and small security scripts I build while learning.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Isfandiyor88/Isfandiyor88/main/assets/claw.svg" alt="" width="100%">
+  <img src="https://raw.githubusercontent.com/Isfandiyor88/Isfandiyor88/main/assets/0952484b-db97-4a03-af68-bdc4155d95e7.webp" alt="G.R.I.Z.Z.L.I" width="340">
 </p>
