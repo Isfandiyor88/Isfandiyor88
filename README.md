@@ -37,6 +37,7 @@ Cybersecurity Engineering student focused on **web application security** and **
 ![Wireshark](https://img.shields.io/badge/Wireshark-0D1117?style=for-the-badge&logo=wireshark&logoColor=00FF41)
 
 **Systems**  
+![Kali Linux](https://img.shields.io/badge/Kali%20Linux-0D1117?style=for-the-badge&logo=kalilinux&logoColor=00FF41)
 ![Windows](https://img.shields.io/badge/Windows-0D1117?style=for-the-badge&logo=windows&logoColor=00FF41)
 
 **Focus areas**  
