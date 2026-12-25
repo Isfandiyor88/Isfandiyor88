@@ -13,17 +13,13 @@
 
 ---
 
-### whoami
+### About
 
-```console
-$ whoami
-grizzli — Isfandiyor Ikromjanov
-          4th-year Cybersecurity Engineering student at TUIT,
-          also studying at Haad Training Center
+Cybersecurity Engineering student focused on **web application security** and **network penetration testing**. I find bugs in lab environments, write up how they work, and build small tools along the way.
 
-$ cat ~/.goal
-learn to break web apps and networks — legally, and explain how
-```
+- **Education** — 4th year, Tashkent University of Information Technologies · Haad Training Center
+- **Location** — Tashkent, Uzbekistan
+- **Looking for** — an internship or junior penetration testing role
 
 ---
 
