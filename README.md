@@ -1,16 +1,30 @@
-## Hi there 👋
+# Isfandiyor Ikromjanov
 
-<!--
-**Isfandiyor88/Isfandiyor88** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Cybersecurity Engineering student — Tashkent, Uzbekistan**
 
-Here are some ideas to get you started:
+4th-year student of Cybersecurity Engineering at
+[Tashkent University of Information Technologies named after Muhammad al-Khwarizmi](https://tuit.uz).
+Also studying at Haad Training Center.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Aspiring penetration tester. Building hands-on skills in web application
+security and network penetration testing, one lab at a time.
+
+---
+
+## Skills
+
+**Languages:** Python, Bash, PowerShell  
+**Tools:** Kali Linux, Burp Suite, Metasploit, Nmap, Wireshark  
+**Systems:** Linux, Windows  
+**Other:** Git, TCP/IP networking
+
+## Currently learning
+
+- Web application security — PortSwigger Web Security Academy
+- Hands-on pentesting labs — TryHackMe / HackTheBox
+- Automating recon with Python and Bash
+
+## What you'll find here
+
+Write-ups from labs and CTF challenges, and small security scripts
+I build while learning.
